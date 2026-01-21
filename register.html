@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regsister Page - JoyfulFind</title>
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<!------CREATING OF FORMS------>
+<body>
+
+    <form action="">
+
+     <h1>Sign Up!</h1>
+
+        <label for="firstname">First Name :</label>
+        <input type="text" placeholder="Input First Name" id="firstname" required>
+        
+
+        <br><br>
+
+
+
+        <label for="surname">Surname :</label>
+        <input type="text" placeholder="Input Surname" id="surname">
+
+        <br><br>
+
+        <label for="email"> E-mail Address :</label>
+        <input type="email" placeholder="e.g abcd@gmail.com" id="email">
+
+        <br><br>
+
+        <label for="password">Password :</label>
+        <input type="password" placeholder="Input 8 character password" id="password">
+
+        <br><br>
+
+        <label for="phone">Contact Information :</label>
+        <input type="tel" placeholder="e.g 0712345678" id="phone">
+
+        <br><br>
+
+        <label for="y.o.b">Year of Birth :</label>
+        <input type="date" id="y.o.b">
+
+        <br><br>
+
+        <label for="dt">Date and Time :</label>
+        <input type="datetime-local" id="dt" required>
+
+        <br><br>
+
+        <label for="file">Upload CV/Resume :</label>
+        <br><br>
+        <input type="file" required id="file">
+        
+        <br><br>
+
+        <label for="yos">Year of Study :</label>
+        <!--DROPDOWN meaning multichoices to select from-->
+        <select name="" id="">
+            <option value="" disabled>---Choose One---</option>
+            <option value=""> Year 1</option>
+            <option value=""> Year 2</option>
+            <option value=""> Year 3</option>
+            <option value=""> Year 4</option>
+        </select>
+
+<br><br>
+     <p>Choose Your Favourite Football Team :</p>
+     <input type="radio" id="mancity" name="team">
+     <label for="mancity">ManCity</label>
+<br>
+     <input type="radio" id="arsenal" name="team">
+     <label for="arsenal">Arsenal</label>
+<br>
+     <input type="radio" id="chelsea" name="team">
+     <label for="chelsea">Chelsea</label>
+<br>
+     <input type="radio" id="newcastle" name="team">
+     <label for="newcastle">Newcastle</label>
+<br>
+     <input type="radio" id="liverpool" name="team">
+     <label for="liverpool">Liverpool</label>
+<br>
+     <input type="radio" id="crystalpalace" name="team">
+     <label for="crystalpalace">CrystalPalace</label>
+<br>
+     <input type="radio" id="manutd" name="team">
+     <label for="manutd">ManUtd</label>
+<br>
+     
+    <p>Choose Web Programming Languages :</p>
+
+    <input type="checkbox" id="hp" name="hp">
+    <label for="hp">PHP</label>
+    <br>
+
+    <input type="checkbox" id="html" name="html">
+    <label for="html">HTML</label>
+    <br>
+
+    <input type="checkbox" id="swift" name="swift">
+    <label for="swift">Swift</label>
+    <br>
+
+    <input type="checkbox" id="python" name="python">
+    <label for="python">Python</label>
+    <br><br>
+
+    <label for="message">Message :</label><br>
+    <textarea name="" id="" cols="50" rows="10" placeholder="Input Text Here..."></textarea>
+<br><br>
+    <button type="submit">Register</button>
+
+    </form>
+    
+</body>
+</html>
