@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="assets/product.png">
     <title>Products Page - JoyfulFind</title>
-    <link rel="stylesheet" href="css/products.css">
 
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.min.js"></script>
 <style>
 body{
 background-image: url(assets/background\ image.jpg);
@@ -38,7 +39,37 @@ background-size: cover;
 <img src="assets/car 8.jpg" alt="">
 
 
+<!-- Carousel -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
 
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="assets/car%201.jpg" alt="car1" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="assets/car%202.jpg" alt="car 2" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img src="assets/car%203.jpg" alt="car 3" class="d-block w-100">
+    </div>
+  </div>
+
+  <!-- Left and right controls/icons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
 
 
 
